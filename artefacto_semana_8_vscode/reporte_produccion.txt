@@ -1,0 +1,12 @@
+==============================
+REPORTE FINAL DE PRODUCCION
+==============================
+Dias registrados: 3
+Total de leche: 24 litros
+Promedio diario de leche: 8 litros
+Total de maiz: 65 kilos
+Promedio diario de maiz: 21.6667 kilos
+
+Alertas:
+- La produccion promedio de leche es adecuada.
+- La produccion promedio de maiz es adecuada.
